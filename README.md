@@ -3,6 +3,8 @@
 A 3D rally game that runs in the browser. Six stages through Borneo take you past oil palm estates, tea hills
 and a stone quarry, over muddy logging roads and flooded villages, with a co-driver calling every corner.
 
+**[Play it in your browser](https://0xaxeloweth.github.io/rally-khatulistiwa/)** on a phone or a computer.
+
 No installation, no account, no build step: plain JavaScript modules, WebGL 2 and
 [three.js](https://threejs.org).
 
