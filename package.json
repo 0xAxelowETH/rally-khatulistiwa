@@ -1,0 +1,23 @@
+{
+  "name": "rally-khatulistiwa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A 3D rally game for the browser, set in Borneo.",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "check": "prettier --check . && eslint . && npm test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "eslint": "^10.0.0",
+    "globals": "^17.0.0",
+    "prettier": "^3.0.0"
+  }
+}

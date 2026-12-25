@@ -1,0 +1,3 @@
+/** Credits in the settings dialog; the full list is in CREDITS.md. */
+export const CREDITS =
+  'Co-op building: 3D model “Koperasi Desa Merah Putih (KOPDES)” by Lyzn, sketchfab.com/Lyzn, CC BY 4.0, textured and given a new yard.<br>Recordings: Trigger Rally (Iwan Gabovitch and others), Freesound (Nox_Sound, soundrecorder7, sengjinn, ahriik, loganzsound, Fission9, Kragnour, xkeril, Anthousai, Lunardrive, leonelmail, dasebr, utsuru, swiftoid, mpfeiffer, Adam_N), Moodist and Pixabay. Cheering: jordiroquer, CC BY 3.0. Engine sound: our own simulation. Co-driver: SentientMattress, freesound.org/s/833028, CC BY 4.0, cut and edited.';

@@ -1,0 +1,40 @@
+// Graphics quality presets.
+
+export const QUALITY_PRESETS = {
+  low: {
+    vegetation: 0.45,
+    drawDistance: 0.72,
+    shadow: 0,
+    dpr: 1,
+    rain: 900,
+    parts: 260,
+    post: 0,
+    cinematic: 0,
+    detailDistance: 30,
+    nearDistance: 24,
+  },
+  medium: {
+    vegetation: 0.8,
+    drawDistance: 0.92,
+    shadow: 1024,
+    dpr: 1.4,
+    rain: 2000,
+    parts: 480,
+    post: 1,
+    cinematic: 1,
+    detailDistance: 6,
+    nearDistance: 36,
+  },
+  high: {
+    vegetation: 1,
+    drawDistance: 1.1,
+    shadow: 2048,
+    dpr: 2,
+    rain: 3400,
+    parts: 800,
+    post: 1,
+    cinematic: 1,
+    detailDistance: 45,
+    nearDistance: 80,
+  },
+};
